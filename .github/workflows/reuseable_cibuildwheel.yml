@@ -23,6 +23,7 @@ jobs:
         arch: [x86_64, i686, aarch64, ppc64le, s390x, armv7l, riscv64]
         build: [manylinux, musllinux]
         include:
+<<<<<<< before updating
           - {arch: x86_64, group: auto}
           - {arch: i686, group: auto}
           - {arch: aarch64, group: extra}
@@ -34,6 +35,13 @@ jobs:
           - {os: windows-latest, arch: x86, build: win, group: extra}
           - {os: windows-2022, arch: ARM64, build: win, group: auto}
           - {os: macos-14, arch: universal2, build: macos, group: auto}
+=======
+          - {os: windows-2025, arch: AMD64, build: win}
+          - {os: windows-2025, arch: x86, build: win}
+          - {os: windows-2025, arch: ARM64, build: win}
+          - {os: macos-13, arch: x86_64, build: macos}
+          - {os: macos-14, arch: arm64, build: macos}
+>>>>>>> after updating
 
     steps:
       - uses: actions/checkout@v7
